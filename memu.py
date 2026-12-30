@@ -1,3 +1,3 @@
-print ('Momo - 160')
-print ("Tea - 20")
+print ('Momo - 180')
+print ("Tea - 50")
 print ("chowmenin - 300")
